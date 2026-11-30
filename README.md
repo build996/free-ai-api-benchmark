@@ -13,18 +13,18 @@ Pairs with the hands-on reviews at **[toolfreebie.com](https://toolfreebie.com)*
 ### Generation throughput
 
 <!-- BENCHMARK_TABLE_START -->
-*Last run: 2026-11-23 (UTC), from a US GitHub Actions runner.*
+*Last run: 2026-11-30 (UTC), from a US GitHub Actions runner.*
 
 | Provider | Model | tokens/s |
 |---|---|---|
-| groq | `openai/gpt-oss-120b` | **458.9** |
-| gemini | `gemini-3.6-flash` | **194.5** |
-| glm | `glm-4-flash` | **20.5** |
+| groq | `openai/gpt-oss-120b` | **480.6** |
+| glm | `glm-4-flash` | **20.0** |
 
 Providers that failed this run:
 
+- **gemini** — HTTP 503: [{
 - **openrouter** — HTTP 404: {"error":{"message":"This model is unavailable for free. The paid version is available now - use thi
-- **mistral** — HTTP 429: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","
+- **mistral** — HTTP 402: {"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_bud
 - **nvidia** — HTTP 410: {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'nvidia/nemotron-3-super-120b-
 <!-- BENCHMARK_TABLE_END -->
 

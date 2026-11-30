@@ -1,0 +1,56 @@
+[
+  {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "ttft_s": 0.359,
+    "total_s": 1.57,
+    "out_tokens": 582,
+    "tokens_from_usage": true,
+    "reasoning_only": false,
+    "reasoning_chars": 158,
+    "streamed": true,
+    "buffered": false,
+    "gen_tokens_per_s": 480.6,
+    "output": "**The HTTP request/response cycle (≈250 words)**  \n\n1. **Client initiates a request** – A web browser (or any HTTP client) builds an HTTP request message. It starts with a request line, e.g. `GET /index.html HTTP/1.1`, followed by headers (Host, User‑Agent, Accept, etc.) and, for methods like POST, an optional body containing form data or JSON.  \n\n2. **DNS & TCP handshake** – The client resolves the domain name to an IP address, opens a TCP connection (usually on port 80 for HTTP or 443 for HTTPS), and completes the three‑way handshake. With HTTPS, a TLS handshake encrypts the channel before any HTTP data is sent.  \n\n3. **Server receives and processes** – The web server (Apache, Nginx, IIS, etc.) reads the request, parses the method, target URI, and headers. It maps the URI to a resource: a static file, a script, or a route handled by an application framework. The server may invoke middleware, authentication checks, or backend services (databases, APIs).  \n\n4. **Server builds a response** – After processing, the server creates an HTTP response message: a status line (`HTTP/1.1 200 OK`), response headers (Content-Type, Content-Length, Set-Cookie, etc.), a blank line, and optionally a body (HTML, JSON, binary data).  \n\n5. **Response travels back** – The response is sent over the same TCP connection. The client reads the status line, headers, and body, then renders the content or processes the data.  \n\n6. **Connection handling** – Depending on the `Connection` header, the socket may be kept alive for further requests (HTTP/1.1 default) or closed after the transaction.  \n\n---\n\n### Common status codes  \n\n| Code | Meaning | Typical use |\n|------|---------|-------------|\n| **200 OK** | The request succeeded and the server is returning the requested representation. | Serving a web page, JSON payload, image, etc. |\n| **404 Not Found** | The server could not locate the resource identified by the request URI. | User typed a wrong URL, broken link, or a deleted page. |\n| **500 Internal Server Error** | The server encountered an unexpected condition that prevented it from fulfilling the request. | Unhandled exception in application code, misconfigured server, or database failure. |\n\nThese codes let the client quickly understand the outcome and decide how to react (display content, show an error page, retry, etc.).",
+    "measured_at": "2026-11-30T18:12:27+00:00"
+  },
+  {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "error": "HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]",
+    "measured_at": "2026-11-30T18:12:38+00:00"
+  },
+  {
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "error": "HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvidia/nemotron-3-super-120b-a12b\",\"code\":404},\"user_id\":\"user_3IelCDcJBqtUG0NuzjeNBE93LuX\"}",
+    "measured_at": "2026-11-30T18:12:38+00:00"
+  },
+  {
+    "provider": "mistral",
+    "model": "mistral-small-latest",
+    "error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
+    "measured_at": "2026-11-30T18:12:39+00:00"
+  },
+  {
+    "provider": "glm",
+    "model": "glm-4-flash",
+    "ttft_s": 0.976,
+    "total_s": 16.744,
+    "out_tokens": 316,
+    "tokens_from_usage": true,
+    "reasoning_only": false,
+    "reasoning_chars": 0,
+    "streamed": true,
+    "buffered": false,
+    "gen_tokens_per_s": 20.0,
+    "output": "The HTTP request/response cycle is the fundamental interaction between a client (like a web browser) and a server. It typically involves the following steps:\n\n1. **Client sends a request**: The client initiates the cycle by sending an HTTP request to the server. This request includes a method (like GET or POST), the URL of the resource, and other headers that may include information such as the user agent or cookies.\n\n2. **Server processes the request**: The server receives the request and processes it. This may involve looking up the requested resource, performing authentication, or executing server-side code.\n\n3. **Server sends a response**: After processing the request, the server sends back an HTTP response. This response includes a status code, headers, and the requested content (if applicable).\n\n4. **Client receives the response**: The client receives the response and processes it. If the response includes content, the client may display it to the user.\n\nStatus codes are three-digit numbers that indicate the result of the request:\n\n- **200 OK**: This status code means the request was successful, and the server has returned the requested data. It's the most common success code.\n\n- **404 Not Found**: This indicates that the server could not find the requested resource. It's typically used when a user tries to access a non-existent page.\n\n- **500 Internal Server Error**: This means that the server encountered an unexpected condition that prevented it from fulfilling the request. It's a catch-all for server errors and can be due to issues like misconfigurations or programming errors.",
+    "measured_at": "2026-11-30T18:12:55+00:00"
+  },
+  {
+    "provider": "nvidia",
+    "model": "nvidia/nemotron-3-super-120b-a12b",
+    "error": "HTTP 410: {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer available.\"}\n",
+    "measured_at": "2026-11-30T18:12:55+00:00"
+  }
+]
