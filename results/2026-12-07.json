@@ -1,0 +1,65 @@
+[
+  {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "ttft_s": 0.546,
+    "total_s": 1.68,
+    "out_tokens": 547,
+    "tokens_from_usage": true,
+    "reasoning_only": false,
+    "reasoning_chars": 223,
+    "streamed": true,
+    "buffered": false,
+    "gen_tokens_per_s": 482.3,
+    "output": "**The HTTP request/response cycle**\n\n1. **Client initiates a request** – A web browser (or any HTTP‑capable client) builds an HTTP request line (e.g., `GET /index.html HTTP/1.1`), adds required headers (Host, User‑Agent, Accept, etc.), and optionally a body (for POST, PUT, etc.). The request is sent over a TCP connection to the server’s IP address on port 80 (HTTP) or 443 (HTTPS).\n\n2. **Server receives and processes** – The web server (Apache, Nginx, IIS, etc.) parses the request, determines the target resource, and may invoke application logic (PHP, Node.js, Python, etc.). It may consult caches, databases, or other services to generate the appropriate response.\n\n3. **Server sends a response** – The server returns an HTTP status line (`HTTP/1.1 200 OK`), a set of response headers (Content‑Type, Content‑Length, Set‑Cookie, etc.), a blank line, and then the response body (HTML, JSON, an image, etc.). The connection can be closed or kept alive for further requests.\n\n4. **Client processes the response** – The browser reads the status code, headers, and body. If the status is 200, it renders the content; if it’s a redirect (3xx) it follows the new URL; if it’s an error (4xx/5xx) it may display an error page or handle it programmatically.\n\n---\n\n### Meaning of key status codes\n\n| Code | Category | Typical Meaning |\n|------|----------|-----------------|\n| **200** | Success (2xx) | The request succeeded and the server returned the requested representation (e.g., an HTML page, JSON data). |\n| **404** | Client error (4xx) | *Not Found*: The server could not locate the requested resource. Often shown when a URL is mistyped or the file has been removed. |\n| **500** | Server error (5xx) | *Internal Server Error*: The server encountered an unexpected condition that prevented it from fulfilling the request. It indicates a problem in server‑side code or configuration, not the client’s request. |\n\nThese codes let clients quickly decide how to react—display content, show an error message, or retry later.",
+    "measured_at": "2026-12-07T18:17:33+00:00"
+  },
+  {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "ttft_s": 6.443,
+    "total_s": 6.68,
+    "out_tokens": 47,
+    "tokens_from_usage": true,
+    "reasoning_only": false,
+    "reasoning_chars": 0,
+    "streamed": true,
+    "buffered": false,
+    "gen_tokens_per_s": 197.6,
+    "output": "The **HTTP (Hypertext Transfer Protocol) request/response cycle** is the foundational process for communication on the web, enabling clients (like browsers) and servers to exchange data.\n\n### The Request/Response Cycle\n\n1. **",
+    "measured_at": "2026-12-07T18:17:40+00:00"
+  },
+  {
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "error": "HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvidia/nemotron-3-super-120b-a12b\",\"code\":404},\"user_id\":\"user_3IelCDcJBqtUG0NuzjeNBE93LuX\"}",
+    "measured_at": "2026-12-07T18:17:40+00:00"
+  },
+  {
+    "provider": "mistral",
+    "model": "mistral-small-latest",
+    "error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
+    "measured_at": "2026-12-07T18:17:40+00:00"
+  },
+  {
+    "provider": "glm",
+    "model": "glm-4-flash",
+    "ttft_s": 1.716,
+    "total_s": 14.541,
+    "out_tokens": 291,
+    "tokens_from_usage": true,
+    "reasoning_only": false,
+    "reasoning_chars": 0,
+    "streamed": true,
+    "buffered": false,
+    "gen_tokens_per_s": 22.7,
+    "output": "The HTTP request/response cycle is the fundamental interaction between a client (like a web browser) and a server. It typically involves the following steps:\n\n1. **Client sends a request**: The client initiates the cycle by sending an HTTP request to the server. This request includes a method (GET, POST, etc.), the URL of the resource, and headers containing additional information.\n\n2. **Server processes the request**: The server receives the request, parses the method and URL, and may also check the headers for additional information.\n\n3. **Server sends a response**: After processing the request, the server sends back an HTTP response. This response includes a status code, headers, and the requested content (if applicable).\n\n4. **Client receives the response**: The client receives the response and processes it. If the status code indicates success, the client may display the content to the user.\n\nHTTP status codes provide information about the request's outcome:\n\n- **200 OK**: This status code indicates that the request was successful, and the content is returned in the response body.\n- **404 Not Found**: This code means that the server could not find the requested resource. It's commonly used when a user tries to access a non-existent page.\n- **500 Internal Server Error**: This indicates that the server encountered an unexpected condition that prevented it from fulfilling the request. It's a catch-all for server errors, not specific to a particular issue.",
+    "measured_at": "2026-12-07T18:17:55+00:00"
+  },
+  {
+    "provider": "nvidia",
+    "model": "nvidia/nemotron-3-super-120b-a12b",
+    "error": "HTTP 410: {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer available.\"}\n",
+    "measured_at": "2026-12-07T18:17:55+00:00"
+  }
+]
