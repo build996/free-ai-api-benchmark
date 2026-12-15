@@ -1,0 +1,65 @@
+[
+  {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "ttft_s": 0.29,
+    "total_s": 1.019,
+    "out_tokens": 561,
+    "tokens_from_usage": true,
+    "reasoning_only": false,
+    "reasoning_chars": 169,
+    "streamed": true,
+    "buffered": false,
+    "gen_tokens_per_s": 769.5,
+    "output": "**The HTTP request/response cycle (≈250 words)**  \n\n1. **Client initiates a request** – A web browser (or any HTTP client) builds an HTTP request line (e.g., `GET /index.html HTTP/1.1`), adds required headers (Host, User‑Agent, Accept, etc.), and may include a body (for POST, PUT, etc.). The client then opens a TCP connection to the server’s IP address on port 80 (HTTP) or 443 (HTTPS) and sends the request bytes.\n\n2. **Server receives and processes** – The web server (Apache, Nginx, IIS, etc.) parses the request line and headers, determines which resource is being asked for, and runs any associated logic (static file lookup, CGI script, application framework, authentication, caching, etc.).  \n\n3. **Server builds a response** – It creates a status line (`HTTP/1.1 200 OK`), adds response headers (Content‑Type, Content‑Length, Set‑Cookie, etc.), and optionally a body containing the requested data (HTML, JSON, an image, etc.). The response is written back over the same TCP connection.\n\n4. **Client receives the response** – The browser reads the status line, checks the status code, processes headers (e.g., handling redirects, cookies, compression), and renders the body. If the connection is keep‑alive, the same socket can be reused for subsequent requests; otherwise it is closed.\n\n5. **Optional follow‑up** – Based on the status code or embedded resources (images, scripts, CSS), the client may issue additional requests, completing the cycle repeatedly for a single page load.\n\n---\n\n### Meaning of common status codes  \n\n| Code | Name | Typical meaning |\n|------|------|-----------------|\n| **200** | **OK** | The request succeeded; the server is returning the requested representation in the response body. |\n| **404** | **Not Found** | The server could not locate the requested resource. The URL is syntactically valid but no matching file or route exists. |\n| **500** | **Internal Server Error** | The server encountered an unexpected condition that prevented it from fulfilling the request—often a bug or unhandled exception in server‑side code. |\n\nThese codes let the client decide how to proceed: display content (200), show a “page not found” error (404), or possibly retry later or log the problem (500).",
+    "measured_at": "2026-12-15T00:19:39+00:00"
+  },
+  {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "ttft_s": 37.532,
+    "total_s": 39.54,
+    "out_tokens": 345,
+    "tokens_from_usage": true,
+    "reasoning_only": false,
+    "reasoning_chars": 0,
+    "streamed": true,
+    "buffered": false,
+    "gen_tokens_per_s": 171.9,
+    "output": "The HTTP (Hypertext Transfer Protocol) request/response cycle is the foundational communication system of the web, operating on a client-server model.\n\n**The Cycle:**\n\n1. **The Request:** It begins when a user performs an action in a browser (the client), such as entering a URL. The browser sends an HTTP request to the target server over the internet. This request includes a **method** (specifying the action, like `GET` to retrieve data or `POST` to send data), **headers** (metadata like browser type and accepted formats), and an optional **body** (data being sent).\n2. **Processing:** The server receives the request, processes the logic, queries databases if necessary, and prepares a response.\n3. **The Response:** The server sends an HTTP response back to the client. This contains headers, the requested payload (like HTML, images, or JSON), and a three-digit **HTTP status code**.\n\n**Common Status Codes:**\n\nStatus codes inform the client about the outcome of the request:\n\n* **200 OK:** Indicates success. The server processed the request correctly and returned the expected data.\n* **404 Not Found:** A client-side error indicating that the server cannot find the requested resource. This usually happens when a URL is misspelled or a webpage has been deleted.\n* **500 Internal Server Error:** A generic server-side error. The request was valid, but the server encountered an unexpected condition—such as a code bug or database failure—that prevented it from fulfilling the request.\n\nOnce the browser receives the response, it renders the content for the user, completing the cycle.",
+    "measured_at": "2026-12-15T00:20:19+00:00"
+  },
+  {
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "error": "HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvidia/nemotron-3-super-120b-a12b\",\"code\":404},\"user_id\":\"user_3IelCDcJBqtUG0NuzjeNBE93LuX\"}",
+    "measured_at": "2026-12-15T00:20:19+00:00"
+  },
+  {
+    "provider": "mistral",
+    "model": "mistral-small-latest",
+    "error": "HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402}",
+    "measured_at": "2026-12-15T00:20:20+00:00"
+  },
+  {
+    "provider": "glm",
+    "model": "glm-4-flash",
+    "ttft_s": 0.737,
+    "total_s": 15.094,
+    "out_tokens": 326,
+    "tokens_from_usage": true,
+    "reasoning_only": false,
+    "reasoning_chars": 0,
+    "streamed": true,
+    "buffered": false,
+    "gen_tokens_per_s": 22.7,
+    "output": "The HTTP request/response cycle is the fundamental interaction between a client (like a web browser) and a server. It consists of the following steps:\n\n1. **Client sends a request**: The client initiates the cycle by sending an HTTP request to the server. This request includes a method (GET, POST, etc.), the URL of the resource, and headers that provide additional information.\n\n2. **Server processes the request**: The server receives the request, parses the method and URL, and may also check the headers for additional information.\n\n3. **Server sends a response**: After processing the request, the server sends back an HTTP response. This response includes a status code, headers, and the requested resource (if applicable).\n\n4. **Client receives the response**: The client receives the response and processes it accordingly. If the status code indicates success, the client may display the resource or take further action.\n\nHTTP status codes are three-digit numbers that indicate the result of the request. Here are the meanings of 200, 404, and 500:\n\n- **200 OK**: This status code indicates that the request was successful, and the server returned the requested resource. It's the most common success code.\n\n- **404 Not Found**: This code means that the server cannot find the requested resource. It's often used when a user tries to access a non-existent page on a website.\n\n- **500 Internal Server Error**: This code indicates that the server encountered an unexpected condition that prevented it from fulfilling the request. It's a catch-all for server errors, and it's not specific to any particular issue.",
+    "measured_at": "2026-12-15T00:20:35+00:00"
+  },
+  {
+    "provider": "nvidia",
+    "model": "nvidia/nemotron-3-super-120b-a12b",
+    "error": "HTTP 410: {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer available.\"}\n",
+    "measured_at": "2026-12-15T00:20:35+00:00"
+  }
+]

@@ -13,12 +13,12 @@ Pairs with the hands-on reviews at **[toolfreebie.com](https://toolfreebie.com)*
 ### Generation throughput
 
 <!-- BENCHMARK_TABLE_START -->
-*Last run: 2026-12-07 (UTC), from a US GitHub Actions runner.*
+*Last run: 2026-12-15 (UTC), from a US GitHub Actions runner.*
 
 | Provider | Model | tokens/s |
 |---|---|---|
-| groq | `openai/gpt-oss-120b` | **482.3** |
-| gemini | `gemini-3.6-flash` | **197.6** |
+| groq | `openai/gpt-oss-120b` | **769.5** |
+| gemini | `gemini-3.6-flash` | **171.9** |
 | glm | `glm-4-flash` | **22.7** |
 
 Providers that failed this run:
